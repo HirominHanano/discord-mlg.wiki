@@ -1,6 +1,6 @@
-[20190927_all.zip Download Link](https://www.dropbox.com/s/7oqlr2sixyhkqqm/20190927_all.zip?dl=0)  
-[20190927_jp.zip Download Link](https://www.dropbox.com/s/hk1mh58djhjno8y/20190927_jp.zip?dl=0)  
-[20190921_cnkr.zip Download Link](https://www.dropbox.com/s/4b93n8we5l240m1/20190921_cnkr.zip?dl=0)  
+[20190927_all.zip Download Link](https://www.dropbox.com/s/7oqlr2sixyhkqqm/20190927_all.zip?dl=0)(jpcnkr csv data inside)  
+[20190927_jp.zip Download Link](https://www.dropbox.com/s/hk1mh58djhjno8y/20190927_jp.zip?dl=0)(jp csv data inside)    
+[20190921_cnkr.zip Download Link](https://www.dropbox.com/s/4b93n8we5l240m1/20190921_cnkr.zip?dl=0) (cnkr csv data inside)   
 <br>
 # 20190927jp
 ## Pickup title
