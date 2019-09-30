@@ -1,6 +1,10 @@
 # Welcome to the discord-mlg wiki!
 Python歴半年のふつつかものですが、よろしくお願いいたします。
 
+## ガシャデータダウンロード（MLG data download）
+v2.2.0以降をお使いの場合、[こちらのDropbox](https://www.dropbox.com/sh/dph3omqrb0mn1y2/AAARp4G9iI6PaqmAYYGrW17xa?dl=0)からダウンロードをお願いします。  
+各バージョンのピックアップカードは[Gacha data description](https://github.com/hiromin0627/discord-mlg/wiki/Gacha-data-description)で確認できます。
+
 ## わかる人へ
 * Python 3.7.3とDiscord.py 1.2.3で動作します！
 
