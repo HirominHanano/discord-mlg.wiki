@@ -2,7 +2,7 @@
 [20191001_jp_v2.zip Download Link](https://www.dropbox.com/s/qb7108h1r21marm/20191001_jp_v2.zip?dl=0)(jp csv data inside)    
 [20190930_cnkr.zip Download Link](https://www.dropbox.com/s/lzvuou9qvsaj1ai/20190930_cnkr.zip?dl=0) (cnkr csv data inside)   
 <br>
-# 20191001jpv2
+# Japanese(20191001_jp_v2)
 ## Pickup title
 - Japanese:ドキドキ♡ハロウィンパーティーガシャ
 ![20191001_jp.png](https://pbs.twimg.com/media/EFr9FZHUUAEMfX6?format=jpg)
@@ -15,7 +15,7 @@
 Card name updated.(2019/10/01 21:44)
 <br>
 
-# 20190927cnkr
+# Chinese and Korea(20190927_cnkr)
 ## Pickup title
 - Chinese:不給糖就搗蛋！萬聖小鎮轉蛋
 ![20190930_cn.png](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71005947_2415335845403114_187113072043753472_n.png?_nc_cat=106&_nc_oc=AQl758id0rJFUv1M8HkcmS9QAwIoaKc6jEBzEQLFAQpNFFskxTOEz6c5A6uHyOFyLuWIbXSdiCqwqn10sCcoFuQT&_nc_ht=scontent-nrt1-1.xx&oh=555406123c14f2cd3cd13564de563e1d&oe=5E39311B)
