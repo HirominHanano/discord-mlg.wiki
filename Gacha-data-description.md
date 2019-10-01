@@ -14,6 +14,7 @@
 <br>
 Card name updated.(2019/10/01 21:44)
 <br>
+
 # 20190927cnkr
 ## Pickup title
 - Chinese:不給糖就搗蛋！萬聖小鎮轉蛋
