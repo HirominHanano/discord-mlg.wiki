@@ -1,17 +1,19 @@
-[20190930_all.zip Download Link](https://www.dropbox.com/s/7oqlr2sixyhkqqm/20190927_all.zip?dl=0)(jpcnkr csv data inside)  
-[20190927_jp.zip Download Link](https://www.dropbox.com/s/94z8930fft1ik3y/20190930_all.zip?dl=0)(jp csv data inside)    
+[20191001_all.zip Download Link](https://www.dropbox.com/s/6v8ydcs8zdjtz02/20191001_all.zip?dl=0)(jpcnkr csv data inside)  
+[20191001_jp.zip Download Link](https://www.dropbox.com/s/vj4ui4csi90re01/20191001_jp.zip?dl=0)(jp csv data inside)    
 [20190930_cnkr.zip Download Link](https://www.dropbox.com/s/lzvuou9qvsaj1ai/20190930_cnkr.zip?dl=0) (cnkr csv data inside)   
 <br>
-# 20190927jp
+# 20191001jp
 ## Pickup title
-- Japanese:ミリオンフェス
-![20190921_jp.png](https://dl.dropboxusercontent.com/s/jkz0dxd3pmu9ddx/20190927_jp.jpg)
+- Japanese:ドキドキ♡ハロウィンパーティーガシャ
+![20191001_jp.png](https://pbs.twimg.com/media/EFr9FZHUUAEMfX6?format=jpg)
 ## Pickup cards
-- [FES]おいしく召し上がれ…♡ 周防桃子
-- [FES]チュッ！てしちゃうぞ♪ 中谷育
+- [限定SSR]いたずら大作 大神環
+- [SSR]私のお気に入り 四条貴音
+- [限定SR]お茶目なヴァンパイアガール 七尾百合子
+- [SR]制服シリーズ 天空橋朋花
 <br>
 
-# 20190921cnkr
+# 20190927cnkr
 ## Pickup title
 - Chinese:不給糖就搗蛋！萬聖小鎮轉蛋
 ![20190930_cn.png](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/71005947_2415335845403114_187113072043753472_n.png?_nc_cat=106&_nc_oc=AQl758id0rJFUv1M8HkcmS9QAwIoaKc6jEBzEQLFAQpNFFskxTOEz6c5A6uHyOFyLuWIbXSdiCqwqn10sCcoFuQT&_nc_ht=scontent-nrt1-1.xx&oh=555406123c14f2cd3cd13564de563e1d&oe=5E39311B)
@@ -27,7 +29,23 @@
 - [SSR]큐티 트릭♪ 미나세 이오리
 - [한정SR]호러 나이트 퍼레이드 노노하라 아카네
 <br>
+
+<!-- 古い奴はこの下から！ -->
+<!-- 古い奴はこの下から！ -->
+<!-- 古い奴はこの下から！ -->
+
 <details><summary>Older version</summary>
+
+<details><summary>20190921jp</summary>
+
+[20190927_jp.zip Download Link](https://www.dropbox.com/s/94z8930fft1ik3y/20190930_all.zip?dl=0)(jp csv data inside)    
+## Pickup title
+- Japanese:ミリオンフェス
+![20190921_jp.png](https://dl.dropboxusercontent.com/s/jkz0dxd3pmu9ddx/20190927_jp.jpg)
+## Pickup cards
+- [FES]おいしく召し上がれ…♡ 周防桃子
+- [FES]チュッ！てしちゃうぞ♪ 中谷育
+</details>
 <details><summary>20190921cnkr</summary>
 
 [20190927_all.zip Download Link](https://www.dropbox.com/s/7oqlr2sixyhkqqm/20190927_all.zip?dl=0)(jpcnkr csv data inside)   
