@@ -1,18 +1,19 @@
-[20191001_all.zip Download Link](https://www.dropbox.com/s/6v8ydcs8zdjtz02/20191001_all.zip?dl=0)(jpcnkr csv data inside)  
-[20191001_jp.zip Download Link](https://www.dropbox.com/s/vj4ui4csi90re01/20191001_jp.zip?dl=0)(jp csv data inside)    
+[20191001_all_v2.zip Download Link](https://www.dropbox.com/s/wa7trz8keuetr75/20191001_all_v2.zip?dl=0)(jpcnkr csv data inside)  
+[20191001_jp_v2.zip Download Link](https://www.dropbox.com/s/qb7108h1r21marm/20191001_jp_v2.zip?dl=0)(jp csv data inside)    
 [20190930_cnkr.zip Download Link](https://www.dropbox.com/s/lzvuou9qvsaj1ai/20190930_cnkr.zip?dl=0) (cnkr csv data inside)   
 <br>
-# 20191001jp
+# 20191001jpv2
 ## Pickup title
 - Japanese:ドキドキ♡ハロウィンパーティーガシャ
 ![20191001_jp.png](https://pbs.twimg.com/media/EFr9FZHUUAEMfX6?format=jpg)
 ## Pickup cards
-- [限定SSR]いたずら大作 大神環
+- [限定SSR]いたずら大作戦 大神環
 - [SSR]私のお気に入り 四条貴音
 - [限定SR]お茶目なヴァンパイアガール 七尾百合子
 - [SR]制服シリーズ 天空橋朋花
 <br>
-
+Card name updated.(2019/10/01 21:44)
+<br>
 # 20190927cnkr
 ## Pickup title
 - Chinese:不給糖就搗蛋！萬聖小鎮轉蛋
