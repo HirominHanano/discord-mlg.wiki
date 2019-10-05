@@ -1,15 +1,31 @@
-# Welcome to the discord-mlg wiki!
-Python歴半年のふつつかものですが、よろしくお願いいたします。
+# v2.2.0以降の方へ
+## [ガシャデータベースダウンロード](https://www.dropbox.com/sh/dph3omqrb0mn1y2/AAARp4G9iI6PaqmAYYGrW17xa?dl=0) 
 
-## ガシャデータダウンロード（MLG data download）
-v2.2.0以降をお使いの場合、[こちらのDropbox](https://www.dropbox.com/sh/dph3omqrb0mn1y2/AAARp4G9iI6PaqmAYYGrW17xa?dl=0)からダウンロードをお願いします。  
-各バージョンのピックアップカードは[Gacha data description](https://github.com/hiromin0627/discord-mlg/wiki/Gacha-data-description)で確認できます。
+## [ガシャデータベースの内容](https://github.com/hiromin0627/discord-mlg/wiki/ガシャデータベースの内容)
 
-## わかる人へ
-* Python 3.7.3とDiscord.py 1.2.3で動作します！
+# 動作環境
+- Python 3.7以降
+- discord.py v1.0.0以降
+- ffmpegを使用
+- これらが動けば、OS環境は問いません
 
-## ミリシタガチャシミュの導入
-簡単2ステップで素敵なミリシタガチャシミュライフを楽しめます！
+# 導入方法
+1. Python 3.7以降を導入してください。
+1. 最新版のdiscord.py（v1.0.0以降）をインストールしてください。
+1. ffmpegを導入し、PATHも通してください。
+1. Discordのデベロッパーサイトからトークンを入手してください。
+1. Discordのデベロッパーサイトにて招待リンクを作成し、使用予定のサーバーに導入してください（管理者権限持つのが一番楽）。
+1. discord-mlgのconfig.iniにトークンとテキストチャンネルID（ガシャ結果ログ出力用）を入力してください。
+    1. BGMも使う場合は、トークン（BGMボット用）とテキストチャンネルID（Bot同士の会話用）を用意、入力してください。
+1. main.pyをPythonで起動します（Windowsだったらrun.batファイルを使用できます）。
+    1. BGMを使用するならば、bgm.pyを起動します（Windowsならrun_bgm.batが使用できます）。
+1. 素敵なガシャライフを！
 
-1. [PythonとDiscord.pyとFFMPEGの導入](https://github.com/hiromin0627/discord-mlg/wiki/Python%E3%81%A8Discord.py%E3%81%A8FFMPEG%E3%81%AE%E5%B0%8E%E5%85%A5)
-2. discord-mlgの展開、トークンとIDの取得、招待、実行
+# その他リンク
+- [バージョン履歴](https://github.com/hiromin0627/discord-mlg/wiki/バージョン履歴)
+- [Slowestroll（ひろみんブログ）](http://blog.hiromin.xyz)
+- [アイドルマスターミリオンライブシアターデイズ公式ツイッター](https://twitter.com/imasml_theater)
+- [韓国版アイドルマスターミリオンライブシアターデイズ公式ツイッター](https://twitter.com/imasmltd_kr)
+- [中国語繁体字版アイドルマスターミリオンライブシアターデイズ公式FaceBook](https://www.facebook.com/idolmastermlTD.ch/)
+- カード情報参考サイト[Fantasia | matsurihi.me](https://mltd.matsurihi.me/)
+- カード情報参考・画像サイト[アイドルマスター ミリオンライブ！ シアターデイズDB【ミリシタDB】](https://imas.gamedbs.jp/mlth/)
