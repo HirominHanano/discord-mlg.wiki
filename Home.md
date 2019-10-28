@@ -8,6 +8,7 @@
 - discord.py v1.0.0以降
 - ffmpegを使用
 - これらが動けば、OS環境は問いません
+  - Windows 10 1903、CentOS 8上で動作確認済み
 
 # 導入方法
 1. Python 3.7以降を導入してください。
