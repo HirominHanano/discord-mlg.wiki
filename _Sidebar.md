@@ -13,4 +13,4 @@ Let's 宣傳！ 拍攝廣告轉蛋
 Let's 프로모션! CF 촬영
 
 ## [ガシャデータベースの内容](https://github.com/hiromin0627/discord-mlg/wiki/ガシャデータベースの内容)
-## [その他のダウンロード（Dropbox）](https://www.dropbox.com/sh/dph3omqrb0mn1y2/AAARp4G9iI6PaqmAYYGrW17xa?dl=0)
+[その他のダウンロード（Dropbox）](https://www.dropbox.com/sh/dph3omqrb0mn1y2/AAARp4G9iI6PaqmAYYGrW17xa?dl=0)
