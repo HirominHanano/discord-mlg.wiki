@@ -1,16 +1,16 @@
-# 最新：20191028
-## [20191028.zip ダウンロードリンク](https://www.dropbox.com/s/udl5yxij4abriqh/20191028.zip?dl=0)
-![限定復刻ガシャ](https://pbs.twimg.com/media/EHsVvi4U8AI9bpb?format=jpg)
+# 最新：20191031
+## [20191031.zip ダウンロードリンク](https://www.dropbox.com/s/grva5v3l4l07l06/20191031.zip?dl=0)
+![セクシー♡ダンシングフィーバーガシャ](https://pbs.twimg.com/media/EHsWZ9RU4AAdZ0q?format=jpg&name=large)
 日本語版  
-限定復刻ガシャ
+セクシー♡ダンシングフィーバーガシャ
   
-![Let's 宣傳！ 拍攝廣告轉蛋](https://camo.githubusercontent.com/f7c7322ce0e57e1c4859b365626dd074f12aa1e2/68747470733a2f2f73636f6e74656e742d6e7274312d312e78782e666263646e2e6e65742f762f74312e302d392f37343436363738315f323433303437343835303535353838305f313434333738303635343134363738313138345f6e2e706e673f5f6e635f6361743d313033265f6e635f6f633d41516b4e4f5f6d584c503869514638317470565775304b796346526b6b3544445a545770647a6e3878313661305649687150316c495931306c596d517356385a3178424b35694264304d6e506b393831535378356e614d64265f6e635f68743d73636f6e74656e742d6e7274312d312e7878266f683d3238343838353166613463666135346562366532333433613239336235303338266f653d3545324332323134)
+![染上秋色♪享樂秋天演唱會轉蛋](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/73138663_2442632146006817_2312848251197325312_o.png?_nc_cat=105&_nc_oc=AQmhvfgoL3JMxMWzS4EZ0r6rpxwJcLA1UBhEQNp4pzGmaaC4RimJ_IMhPOmB6VuENXFikw-OQX3t1Y8wDihvV_73&_nc_ht=scontent-nrt1-1.xx&oh=5cdbd3175560d8f8755e0878c36417c7&oe=5E64E3F9)
 中国語繁体字版  
-Let's 宣傳！ 拍攝廣告轉蛋
+染上秋色♪享樂秋天演唱會轉蛋
 
-![Let's 프로모션! CF 촬영](https://camo.githubusercontent.com/27d12f3d5824700bd780a816eec51055a54ca378/68747470733a2f2f7062732e7477696d672e636f6d2f6d656469612f4548544f72745055554141474d397a3f666f726d61743d706e67266e616d653d6c61726765)
+![가을 빛으로 물들어♪ Enjoy Autumn Live 촬영 진행!](https://pbs.twimg.com/media/EIL4OzPXsAAGkeo?format=png&name=large)
 韓国語版  
-Let's 프로모션! CF 촬영
+가을 빛으로 물들어♪ Enjoy Autumn Live 촬영 진행!
 
 ## [ガシャデータベースの内容](https://github.com/hiromin0627/discord-mlg/wiki/ガシャデータベースの内容)
 [その他のダウンロード（Dropbox）](https://www.dropbox.com/sh/dph3omqrb0mn1y2/AAARp4G9iI6PaqmAYYGrW17xa?dl=0)
