@@ -5,14 +5,14 @@
 
 # 動作環境
 - Python 3.7以降
-- discord.py v1.0.0以降
+- discord.py v1.2.4以降
 - ffmpegを使用
 - これらが動けば、OS環境は問いません
   - Windows 10 1903、CentOS 8上で動作確認済み
 
 # 導入方法
 1. Python 3.7以降を導入してください。
-1. 最新版のdiscord.py（v1.0.0以降）をインストールしてください。
+1. 最新版のdiscord.py（v1.2.4以降）をインストールしてください。
 1. ffmpegを導入し、PATHも通してください。
 1. Discordのデベロッパーサイトからトークンを入手してください。
 1. Discordのデベロッパーサイトにて招待リンクを作成し、使用予定のサーバーに導入してください（管理者権限持つのが一番楽）。
@@ -21,6 +21,10 @@
 1. main.pyをPythonで起動します（Windowsだったらrun.batファイルを使用できます）。
     1. BGMを使用するならば、bgm.pyを起動します（Windowsならrun_bgm.batが使用できます）。
 1. 素敵なガシャライフを！
+
+# お知らせ
+Discordのボイスチャンネルの仕様変更により、**discord.py 1.2.3以前では動かなくなりました**。　　
+discord.pyの更新をすることによって今まで通り動作します。
 
 # その他リンク
 - [バージョン履歴](https://github.com/hiromin0627/discord-mlg/wiki/バージョン履歴)
