@@ -1,6 +1,6 @@
 # 最新：20191117
 ## [20191117.zip ダウンロードリンク](https://www.dropbox.com/s/5946tu1b4uf420m/20191117.zip?dl=0)
-![恋するラブリーガールガシャ]()
+![恋するラブリーガールガシャ](https://pbs.twimg.com/media/EIQU3n3WwAAp37W?format=jpg&name=medium)
 日本語版  
 恋するラブリーガールガシャ
   
