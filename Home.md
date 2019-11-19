@@ -5,7 +5,7 @@
 
 # 動作環境
 - Python 3.7以降
-- discord.py** v1.2.5**以降
+- discord.py **v1.2.5**以降
 - ffmpegを使用
 - これらが動けば、OS環境は問いません
   - Windows 10 1903、CentOS 8上で動作確認済み
