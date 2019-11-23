@@ -3,7 +3,7 @@
 - [https://hiromin.xyz/discordmlg/](https://hiromin.xyz/discordmlg/)
 
 # お知らせ
-Discordのボイスチャンネルとリアクションの仕様変更により、**discord.py 1.2.4以前では動かなくなりました**。　　
+Discordのボイスチャンネルとリアクションの仕様変更により、**discord.py 1.2.4以前では動かなくなりました**。  
 discord.pyの更新をすることによって今まで通り動作します。
 
 # その他リンク
